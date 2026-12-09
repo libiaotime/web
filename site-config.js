@@ -1,5 +1,5 @@
 const supportSite = {
-  developerName: "Libiao",
+  developerName: "Biaolo",
   supportEmail: "libiaotime@163.com",
 
   // 按需补充个别 App 的数据、权限、服务商和保留方式。

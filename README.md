@@ -1,4 +1,4 @@
-# Libiao 应用支持
+# Biaolo 应用支持
 
 [支持首页](./index.html) · [隐私政策](./privacy.html) · [服务条款](./terms.html)
 
